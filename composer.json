@@ -18,7 +18,7 @@
         "php": "^8.4",
         "aws/aws-sdk-php": "^3.399",
         "dicebear/core": "^10.7",
-        "dicebear/styles": "^10.6",
+        "dicebear/styles": "^11.0",
         "inertiajs/inertia-laravel": "^3.0",
         "laravel/ai": "^1.1",
         "laravel/fortify": "^1.37.2",
