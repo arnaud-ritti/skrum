@@ -17,7 +17,7 @@
     "require": {
         "php": "^8.4",
         "aws/aws-sdk-php": "^3.399",
-        "dicebear/core": "^10.7",
+        "dicebear/core": "^11.0",
         "dicebear/styles": "^10.6",
         "inertiajs/inertia-laravel": "^3.0",
         "laravel/ai": "^1.1",
